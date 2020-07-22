@@ -1,24 +1,29 @@
 # Jupyter Notebook
-[Jupyter Notebook設定方法](https://karupoimou.hatenablog.com/entry/2019/04/29/055658)
-### chrome使う
-```
-#------------------------------------------------------------------------------
-# 変更箇所
-#------------------------------------------------------------------------------
-import webbrowser
-webbrowser.register('chrome', None, 
-            webbrowser.GenericBrowser('C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe'))
-c.NotebookApp.browser = 'chrome'
-c.NotebookApp.open_browser = True
-#   - 2 opens a new tab,
-#   - 1 opens a new window,
-#   - 0 opens in an existing window.
-c.NotebookApp.webbrowser_open_new = 2
-#   最初に開くフォルダの指定,
-c.NotebookApp.notebook_dir = 'C:/work/python'
-```
+
+1. chrome使う
+
+> [Jupyter Notebook設定方法](https://karupoimou.hatenablog.com/entry/2019/04/29/055658)
+ ```
+ #------------------------------------------------------------------------------
+ # 変更箇所
+ #------------------------------------------------------------------------------
+ import webbrowser
+ webbrowser.register('chrome', None, 
+             webbrowser.GenericBrowser('C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe'))
+ c.NotebookApp.browser = 'chrome'
+ c.NotebookApp.open_browser = True
+ #   - 2 opens a new tab,
+ #   - 1 opens a new window,
+ #   - 0 opens in an existing window.
+ c.NotebookApp.webbrowser_open_new = 2
+ #   最初に開くフォルダの指定,
+ c.NotebookApp.notebook_dir = 'C:/work/python'
+ ```
+
+2. [並行処理・並列処理](https://qiita.com/ogihara/items/1b7f002b7d14a2710bce)
+
 # Matplotlib
-[Matplotlib色](https://matplotlib.org/3.1.0/tutorials/colors/colormaps.html)
+1. [Matplotlib色](https://matplotlib.org/3.1.0/tutorials/colors/colormaps.html)
 ```
 cmaps['Perceptually Uniform Sequential'] = [
             'viridis', 'plasma', 'inferno', 'magma', 'cividis']

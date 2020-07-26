@@ -49,3 +49,6 @@ $ crontab -l
 ```
 $ cd /cygdrive/c/work
 ```
+3. Git設定
+$  git config --global user.email "you@example.com"
+$  git config --global user.name "Your Name"

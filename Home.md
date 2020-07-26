@@ -37,3 +37,9 @@ cmaps['Sequential'] = [
 [WindowsでCygwinを使ってcronする](http://hitorisu.hatenablog.jp/entry/2012/08/10/183612)
 
 管理者として実行Cygwin
+$ cygrunsrv -I cron -p /usr/sbin/cron -a -n
+$ cygrunsrv --start cron
+$ crontab -e
+
+ローカルフォルダアクセス
+$ cd /cygdrive/c/work

@@ -33,3 +33,6 @@ cmaps['Sequential'] = [
             'YlOrBr', 'YlOrRd', 'OrRd', 'PuRd', 'RdPu', 'BuPu',
             'GnBu', 'PuBu', 'YlGnBu', 'PuBuGn', 'BuGn', 'YlGn']
 ```
+# Git
+[WindowsでCygwinを使ってcronする](http://hitorisu.hatenablog.jp/entry/2012/08/10/183612)
+管理者として実行Cygwin

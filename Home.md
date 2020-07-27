@@ -52,3 +52,5 @@ $ cd /cygdrive/c/work
 3. Git設定
 $  git config --global user.email "you@example.com"
 $  git config --global user.name "Your Name"
+
+3. [Cygwin FAQ](https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures)

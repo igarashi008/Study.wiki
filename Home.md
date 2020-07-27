@@ -54,4 +54,4 @@ $ cd /cygdrive/c/work
 $  git config --global user.email "you@example.com"
 $  git config --global user.name "Your Name"
 ```
-3. [Cygwin FAQ](https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures)
+4. [Cygwin FAQ](https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures)

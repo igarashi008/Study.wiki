@@ -54,6 +54,9 @@ $ cd /cygdrive/c/work
 $  git config --global user.email "you@example.com"
 $  git config --global user.name "Your Name"
 ```
+4. [Gitの基本](https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E5%9F%BA%E6%9C%AC-%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E5%B1%A5%E6%AD%B4%E3%81%AE%E9%96%B2%E8%A6%A7)
+
+    git log --pretty=format:"%h - %an, %ar : %s"
 # Cygwin
 1. [Cygwin FAQ](https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures)
 2. [cygrunsrv](https://ooo.iiyudana.net/htm/cygwin_chp15frame.htm)

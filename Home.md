@@ -43,7 +43,8 @@ cmaps['Sequential'] = [
 $ cygrunsrv -I cron -p /usr/sbin/cron -a -n
 $ cygrunsrv --start cron
 $ crontab -e
-* */2 * * * cd /cygdrive/c/work/GitHub/Test02; git add -A; git commit -m "Hourly backup"; git push https://igarashi008:Kshen123@github.com/igarashi008/Test02.git;
+#2時間おき
+0 */2 * * * cd /cygdrive/c/work/GitHub/Test02; git add -A; git commit -m "Hourly backup"; git push https://igarashi008:Kshen123@github.com/igarashi008/Test02.git;
 $ crontab -l
 $ /usr/bin/cronevents
 ```

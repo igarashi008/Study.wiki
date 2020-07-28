@@ -2,7 +2,7 @@
 
 1. chrome使う
 
-> [Jupyter Notebook設定方法](https://karupoimou.hatenablog.com/entry/2019/04/29/055658)
+    [Jupyter Notebook設定方法](https://karupoimou.hatenablog.com/entry/2019/04/29/055658)
  ```
  #------------------------------------------------------------------------------
  # 変更箇所
@@ -35,9 +35,9 @@ cmaps['Sequential'] = [
 ```
 # Git
 1. [WindowsでCygwinを使ってcronする](http://hitorisu.hatenablog.jp/entry/2012/08/10/183612)
-> [cron設定](https://eng-entrance.com/linux-command-crontab)
+    [cron設定](https://eng-entrance.com/linux-command-crontab)
 
-> 管理者として実行Cygwin
+    管理者として実行Cygwin
 ```
 $ cygrunsrv -I cron -p /usr/sbin/cron -a -n
 $ cygrunsrv --start cron

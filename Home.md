@@ -35,6 +35,7 @@ cmaps['Sequential'] = [
 ```
 # Git
 1. [WindowsでCygwinを使ってcronする](http://hitorisu.hatenablog.jp/entry/2012/08/10/183612)
+
     [cron設定](https://eng-entrance.com/linux-command-crontab)
 
     管理者として実行Cygwin
@@ -44,6 +45,7 @@ $ cygrunsrv --start cron
 $ crontab -e
 * */2 * * * cd /cygdrive/c/work/GitHub/Test02; git add -A; git commit -m "Hourly backup"; git push https://igarashi008:Kshen123@github.com/igarashi008/Test02.git;
 $ crontab -l
+$ /usr/bin/cronevents
 ```
 2. ローカルフォルダアクセス
 ```

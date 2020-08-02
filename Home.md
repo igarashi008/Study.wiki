@@ -22,10 +22,13 @@
 
 2. [並行処理・並列処理](https://qiita.com/ogihara/items/1b7f002b7d14a2710bce)
 3. [Jupyter notebook never finishes processing using multiprocessing](https://stackoverflow.com/questions/47313732/jupyter-notebook-never-finishes-processing-using-multiprocessing-python-3)
-4. [Python, pipでrequirements.txt](https://note.nkmk.me/python-pip-install-requirements/)
+4. 環境設定
+
+    [Python, pipでrequirements.txt](https://note.nkmk.me/python-pip-install-requirements/)
 ```
 $ pip freeze > requirements.txt
 $ pip install -r requirements.txt
+$ pip install oandapyV20
 ```
 
 # Matplotlib

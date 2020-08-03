@@ -27,13 +27,15 @@
     [Python, pipでrequirements.txt](https://note.nkmk.me/python-pip-install-requirements/)
 ```
 $ pip freeze > requirements.txt
-$ pip install -r requirements.txt
+$ pip install -r requirements.txt --user
 $ pip install oandapyV20
 $ pip install schedule
 $ pip install mplfinance
 $ pip install mpl_finance
 ```
+5. [RuntimeError: This event loop is already running.]の対策
 
+    [nest-asyncio - PyPI](https://pypi.org/project/nest-asyncio/)
 # Matplotlib
 1. [Matplotlib色](https://matplotlib.org/3.1.0/tutorials/colors/colormaps.html)
 ```

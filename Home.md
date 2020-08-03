@@ -77,3 +77,7 @@ $  git config --global user.name "Your Name"
 # Cygwin
 1. [Cygwin FAQ](https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures)
 2. [cygrunsrv](https://ooo.iiyudana.net/htm/cygwin_chp15frame.htm)
+# sklearn
+1. [svm](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html)
+
+    kernel{‘linear’, ‘poly’, ‘rbf’, ‘sigmoid’, ‘precomputed’}, default=’rbf’

@@ -32,6 +32,7 @@ $ pip install oandapyV20
 $ pip install schedule
 $ pip install mplfinance
 $ pip install mpl_finance
+$ pip install nest_asyncio
 ```
 5. [RuntimeError: This event loop is already running.]の対策
 

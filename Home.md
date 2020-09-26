@@ -84,3 +84,8 @@ $  git config --global user.name "Your Name"
 1. [svm](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html)
 
     kernel{‘linear’, ‘poly’, ‘rbf’, ‘sigmoid’, ‘precomputed’}, default=’rbf’
+
+# Xcode
+1. ソースコード開く
+
+ViewControlSwift -> option + lClick 
